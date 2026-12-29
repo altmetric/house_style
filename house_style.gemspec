@@ -23,5 +23,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'rubocop-factory_bot', '~> 2.27'
 
   spec.add_development_dependency 'bundler', '~> 2.0'
+  spec.add_development_dependency 'minitest', '~> 5.0'
+  spec.add_development_dependency 'railties', '>= 6.0', '< 9.0'
   spec.add_development_dependency 'rake', '~> 13.0'
 end

@@ -2,6 +2,10 @@
 
 ## CURRENT
 
+### Bug fixes
+
+- Preserve existing RuboCop settings when running `rails generate house_style:install`.
+
 ## 4.0.4
 
 ### Changes

@@ -38,13 +38,16 @@ inherit_gem:
 $ rails generate house_style:install
 ```
 
-This will create `.rubocop.yml` files in your project root and `spec` folders.
+The generator creates `.rubocop.yml` files in the project root and `spec`, and
+in `db/migrate` and `features` if those directories exist. When a file already
+exists, the generator adds missing inheritance and plugin entries. Existing
+rules and `.rubocop_todo.yml` exclusions keep precedence over the defaults.
+You can run the generator again without duplicating its entries.
 
 ## Development
 
-The gem has no executable code of its own, so there is no test suite to speak of.
-
-Before committing any changes, ensure that it conforms to its own rubocop settings.
+Run `bundle exec rake test` to exercise the generator.
+Before committing, run `bundle exec rubocop` to check the project's own style.
 
 To install this gem onto your local machine, run `bundle exec rake install`.
 
